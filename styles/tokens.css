@@ -1,0 +1,70 @@
+:root {
+  /* Core Palette — White, Black, Neutral Grey (#F2F2F7) */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-grey: #F2F2F7;
+
+  /* Functional Ink & Surface Scale */
+  --bg-page: var(--color-white);
+  --bg-surface: var(--color-grey);
+  --bg-inverse: var(--color-black);
+
+  --ink-primary: var(--color-black);
+  --ink-secondary: #3A3A3C;
+  --ink-muted: #6E6E73;
+  --ink-inverse: var(--color-white);
+  --ink-inverse-muted: rgba(255, 255, 255, 0.7);
+
+  --border-subtle: rgba(0, 0, 0, 0.09);
+  --border-strong: rgba(0, 0, 0, 0.22);
+  --border-solid: var(--color-black);
+  --border-inverse: rgba(255, 255, 255, 0.16);
+
+  /* Typography — Adobe Fonts Agenda (Single Family System) */
+  --font-sans: "agenda", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+
+  --weight-thin: 100;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Editorial Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.375rem;     /* 22px */
+  --text-xl: 1.875rem;     /* 30px */
+  --text-2xl: 2.5rem;      /* 40px */
+  --text-3xl: 3.5rem;      /* 56px */
+  --text-hero: clamp(2.75rem, 5.5vw, 5.25rem);
+  --text-display-xl: clamp(3.25rem, 7.2vw, 6.5rem);
+
+  /* Spacing & Layout */
+  --container-max: 100%;
+  --gutter: 20px;
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+  --announcement-height: 36px;
+  --nav-height: 78px;
+
+  /* Spacing Scale Tokens */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.5rem;   /* 24px */
+  --space-6: 2rem;     /* 32px */
+  --space-7: 3rem;     /* 48px */
+  --space-8: 4rem;     /* 64px */
+  --space-9: 6rem;     /* 96px */
+  --space-10: 8rem;    /* 128px */
+
+  /* Geometry & Elevation (Zero Radius, Zero Shadow) */
+  --radius-none: 0px;
+  --shadow-none: none;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-med: 340ms;
+}
